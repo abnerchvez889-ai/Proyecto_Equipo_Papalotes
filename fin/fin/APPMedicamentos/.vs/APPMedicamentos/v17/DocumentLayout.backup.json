@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|c:\\users\\usuario\\desktop\\fin\\fin\\fin\\appmedicamentos\\appmedicamentos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|solutionrelative:appmedicamentos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\appmedicamentos\\formdoctores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|solutionrelative:appmedicamentos\\formdoctores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\appmedicamentos\\formdoctores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|solutionrelative:appmedicamentos\\formdoctores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|c:\\users\\usuario\\desktop\\fin\\fin\\fin\\appmedicamentos\\appmedicamentos\\fechascs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|solutionrelative:appmedicamentos\\fechascs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\appmedicamentos\\fechascs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|solutionrelative:appmedicamentos\\fechascs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|c:\\users\\usuario\\desktop\\fin\\fin\\fin\\appmedicamentos\\appmedicamentos\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|solutionrelative:appmedicamentos\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\appmedicamentos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|solutionrelative:appmedicamentos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|c:\\users\\usuario\\desktop\\fin\\fin\\fin\\appmedicamentos\\appmedicamentos\\fechascs.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|solutionrelative:appmedicamentos\\fechascs.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\appmedicamentos\\formdoctores.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346F36EF-9BA4-491A-966F-D99095A7DEF9}|APPMedicamentos\\APPMedicamentos.csproj|solutionrelative:appmedicamentos\\formdoctores.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Form1.cs",
+              "RelativeDocumentMoniker": "APPMedicamentos\\Form1.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Form1.cs",
+              "RelativeToolTip": "APPMedicamentos\\Form1.cs",
+              "ViewState": "AgIAAAACAAAAAAAAAAAkwBsCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:00:32.231Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Fechascs.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Fechascs.cs",
+              "RelativeDocumentMoniker": "APPMedicamentos\\Fechascs.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Fechascs.cs",
+              "RelativeToolTip": "APPMedicamentos\\Fechascs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:54:30.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "APPMedicamentos\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Form1.Designer.cs",
+              "RelativeToolTip": "APPMedicamentos\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:46:38.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Fechascs.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Fechascs.Designer.cs",
+              "RelativeDocumentMoniker": "APPMedicamentos\\Fechascs.Designer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Fechascs.Designer.cs",
+              "RelativeToolTip": "APPMedicamentos\\Fechascs.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:46:29.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Formdoctores.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Formdoctores.Designer.cs",
+              "RelativeDocumentMoniker": "APPMedicamentos\\Formdoctores.Designer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Formdoctores.Designer.cs",
+              "RelativeToolTip": "APPMedicamentos\\Formdoctores.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:22:52.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Formdoctores.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Formdoctores.cs",
+              "RelativeDocumentMoniker": "APPMedicamentos\\Formdoctores.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Formdoctores.cs",
+              "RelativeToolTip": "APPMedicamentos\\Formdoctores.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAADwv3oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:20:12.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Formdoctores.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Formdoctores.cs",
+              "RelativeDocumentMoniker": "APPMedicamentos\\Formdoctores.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Formdoctores.cs [Dise\u00F1o]",
+              "RelativeToolTip": "APPMedicamentos\\Formdoctores.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:06:03.429Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Form1.cs",
+              "RelativeDocumentMoniker": "APPMedicamentos\\Form1.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "APPMedicamentos\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:49:33.441Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Fechascs.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Fechascs.cs",
+              "RelativeDocumentMoniker": "APPMedicamentos\\Fechascs.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\fin\\fin\\fin\\APPMedicamentos\\APPMedicamentos\\Fechascs.cs [Dise\u00F1o]",
+              "RelativeToolTip": "APPMedicamentos\\Fechascs.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:28:44.693Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
